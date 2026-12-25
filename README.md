@@ -18,23 +18,23 @@ Python-Programming-Fundamentals/
 │   ├── factorial.py
 │   └── prime_number.py
 │
-├── 04_Tuples_and_Sets/
-│   ├── tuples.py
-│   └── sets.py
-│
-├── 05_Strings/
-│   ├── string_operations.py
-│   └── palindrome.py
-│
+├── 07_Modules_and_Packages/
+│   ├── calculator_module.py
+│   └── main.py
+|
 ├── 06_Object_Oriented_Programming/
 │   ├── classes_objects.py
 │   ├── inheritance.py
 │   └── polymorphism.py
-│
-├── 07_Modules_and_Packages/
-│   ├── calculator_module.py
-│   └── main.py
+|
+├── 05_Strings/
+│   ├── string_operations.py
+│   └── palindrome.py
+|
+├── 04_Tuples_and_Sets/
+│   ├── tuples.py
+│   └── sets.py
 │
 ├── README.md
-└── .gitignore
-```
+
+
